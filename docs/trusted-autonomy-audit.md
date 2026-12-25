@@ -4,8 +4,6 @@ Audit date: 2026-05-07
 
 Source reviewed: *Foundations of Trusted Autonomy*, Hussein A. Abbass, Jason Scholz, and Darryn J. Reid, eds., Springer Open, 2018. eBook ISBN `978-3-319-64816-3`, DOI `10.1007/978-3-319-64816-3`.
 
-Local source file reviewed: `/Volumes/Asylum/_Downloads/978-3-319-64816-3.pdf`
-
 ## Method
 
 The audit extracted the PDF table of contents, chapter openings, and section headings, then compared the book's concepts against current Sakshi code and docs. The goal was not to import the book wholesale. The filter was Sakshi's Witness boundary:
