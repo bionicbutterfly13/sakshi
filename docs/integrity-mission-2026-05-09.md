@@ -6,7 +6,7 @@ Bring Sakshi closer to integrity by fixing false-green safety/control surfaces.
 
 ## Operating Rules
 
-- Work inside `/Volumes/Asylum/dev/sakshi`.
+- Work inside this repository.
 - Use the repo-local `.venv` for verification.
 - Commit coherent slices.
 - Do not touch Sync directories.
